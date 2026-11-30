@@ -1,0 +1,39 @@
+{
+  "scenario": "Pruebas controladas; no mezclar con errores de uso normal",
+  "summary": {
+    "count": 2,
+    "median_ms": 1032.8700000000001,
+    "p95_ms": 2065.737,
+    "error_rate": 1.0,
+    "review_rate": 0.0,
+    "states": {
+      "error": 2
+    },
+    "errors": {
+      "ValueError": 1,
+      "URLError": 1
+    }
+  },
+  "traces": [
+    {
+      "trace_id": "21716571e81a48f4b5dc3d9f0a341aad",
+      "timestamp": "2026-11-30T21:30:47.840654+00:00",
+      "mode": "documental",
+      "case_id": "F01",
+      "run_id": "51e6657af8a34e8c8931bada8acbf482",
+      "status": "error",
+      "error_type": "ValueError",
+      "latency_ms": 0.003
+    },
+    {
+      "trace_id": "fca973b53091461e9b398dd6df503c95",
+      "timestamp": "2026-11-30T21:30:47.841419+00:00",
+      "mode": "llm",
+      "case_id": "F02",
+      "run_id": "51e6657af8a34e8c8931bada8acbf482",
+      "status": "error",
+      "error_type": "URLError",
+      "latency_ms": 2065.737
+    }
+  ]
+}

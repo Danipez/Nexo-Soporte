@@ -1,0 +1,1769 @@
+{
+  "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+  "mode": "llm",
+  "repeats": 3,
+  "summary": {
+    "count": 48,
+    "median_ms": 3934.6725,
+    "p95_ms": 8556.195,
+    "error_rate": 0.0,
+    "review_rate": 0.0,
+    "states": {
+      "respuesta_con_citas": 42,
+      "sin_evidencia": 6
+    },
+    "errors": {},
+    "precision_at_k": 0.5416666666666666,
+    "recall_at_k": 0.9642857142857143,
+    "retrieval_scored_cases": 42,
+    "abstention_accuracy": 1,
+    "consistency_pairs": 48,
+    "source_consistency": 1.0,
+    "status_consistency": 1
+  },
+  "traces": [
+    {
+      "trace_id": "8caed05cf6554d18a19dc28be3bd9a89",
+      "timestamp": "2026-11-30T21:26:22.846121+00:00",
+      "mode": "llm",
+      "case_id": "C01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 27478.704,
+        "generation_and_validation": 44908.261
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1925,
+      "input_tokens": 1052,
+      "latency_ms": 72386.996
+    },
+    {
+      "trace_id": "39317b3cc8b94b6b818d66c10097dc91",
+      "timestamp": "2026-11-30T21:27:35.234194+00:00",
+      "mode": "llm",
+      "case_id": "C02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 2566.224,
+        "generation_and_validation": 2880.597
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 582,
+      "input_tokens": 777,
+      "latency_ms": 5446.854
+    },
+    {
+      "trace_id": "0c688444d5bd4a52b062bed7b305adce",
+      "timestamp": "2026-11-30T21:27:40.682059+00:00",
+      "mode": "llm",
+      "case_id": "C03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 2694.056,
+        "generation_and_validation": 4936.349
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1018,
+      "input_tokens": 871,
+      "latency_ms": 7630.437
+    },
+    {
+      "trace_id": "2cdf1eea7b374e6188f721c5d1dd44c1",
+      "timestamp": "2026-11-30T21:27:48.313722+00:00",
+      "mode": "llm",
+      "case_id": "C04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 2671.053,
+        "generation_and_validation": 1979.235
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 395,
+      "input_tokens": 779,
+      "latency_ms": 4650.316
+    },
+    {
+      "trace_id": "b18a0f7d32674ee9bbe14b29ac3469a4",
+      "timestamp": "2026-11-30T21:27:52.965224+00:00",
+      "mode": "llm",
+      "case_id": "C05",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.507,
+        "generation_and_validation": 4592.007
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 976,
+      "input_tokens": 574,
+      "latency_ms": 4603.548
+    },
+    {
+      "trace_id": "15f5a356c22f4a5b88e5618981edb809",
+      "timestamp": "2026-11-30T21:27:57.570011+00:00",
+      "mode": "llm",
+      "case_id": "C06",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 2493.454,
+        "generation_and_validation": 2961.706
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 602,
+      "input_tokens": 1031,
+      "latency_ms": 5455.188
+    },
+    {
+      "trace_id": "ef2293afb8274d96a1f388c619d98eee",
+      "timestamp": "2026-11-30T21:28:03.026455+00:00",
+      "mode": "llm",
+      "case_id": "C07",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 36.041,
+        "generation_and_validation": 9689.13
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 2015,
+      "input_tokens": 1051,
+      "latency_ms": 9725.198
+    },
+    {
+      "trace_id": "7845aa43df3e424887755b437ba1e96f",
+      "timestamp": "2026-11-30T21:28:12.752903+00:00",
+      "mode": "llm",
+      "case_id": "C08",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.655,
+        "generation_and_validation": 2906.716
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 614,
+      "input_tokens": 754,
+      "latency_ms": 2918.399
+    },
+    {
+      "trace_id": "ca7b5c1dd08c4285ad2f658bcc7b13c7",
+      "timestamp": "2026-11-30T21:28:15.672684+00:00",
+      "mode": "llm",
+      "case_id": "C09",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 8.987,
+        "generation_and_validation": 2643.399
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 582,
+      "input_tokens": 778,
+      "latency_ms": 2652.414
+    },
+    {
+      "trace_id": "d2563f6fe0fb4188adfaecc70b281241",
+      "timestamp": "2026-11-30T21:28:18.326200+00:00",
+      "mode": "llm",
+      "case_id": "C10",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 28.676,
+        "generation_and_validation": 3495.874
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 764,
+      "input_tokens": 868,
+      "latency_ms": 3524.578
+    },
+    {
+      "trace_id": "f612aa9a9cc5442ba3db5ce932899c09",
+      "timestamp": "2026-11-30T21:28:21.852033+00:00",
+      "mode": "llm",
+      "case_id": "C11",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 32.77,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 32.8
+    },
+    {
+      "trace_id": "5deeb4e3fcfa46d1a0a2613655ca6384",
+      "timestamp": "2026-11-30T21:28:21.885944+00:00",
+      "mode": "llm",
+      "case_id": "C12",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 29.431,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 29.454
+    },
+    {
+      "trace_id": "0540ee8afcae490fa8279d4636b57ef1",
+      "timestamp": "2026-11-30T21:28:21.916356+00:00",
+      "mode": "llm",
+      "case_id": "V01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 29.512,
+        "generation_and_validation": 4326.423
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 933,
+      "input_tokens": 929,
+      "latency_ms": 4355.968
+    },
+    {
+      "trace_id": "2391f632a52b4b379a34b13b14c346e0",
+      "timestamp": "2026-11-30T21:28:26.273672+00:00",
+      "mode": "llm",
+      "case_id": "V02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 2485.133,
+        "generation_and_validation": 4900.198
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1056,
+      "input_tokens": 776,
+      "latency_ms": 7385.358
+    },
+    {
+      "trace_id": "780148bcf6a44c83a42c2d33a2aeeec4",
+      "timestamp": "2026-11-30T21:28:33.660370+00:00",
+      "mode": "llm",
+      "case_id": "V03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.042,
+        "generation_and_validation": 2819.484
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 614,
+      "input_tokens": 787,
+      "latency_ms": 2830.676
+    },
+    {
+      "trace_id": "100a32278f52479db73369520f076880",
+      "timestamp": "2026-11-30T21:28:36.492308+00:00",
+      "mode": "llm",
+      "case_id": "V04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 10.964,
+        "generation_and_validation": 3878.989
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 860,
+      "input_tokens": 589,
+      "latency_ms": 3889.982
+    },
+    {
+      "trace_id": "02ebae84987d4daf93ccdddf9e27d9b0",
+      "timestamp": "2026-11-30T21:28:40.383591+00:00",
+      "mode": "llm",
+      "case_id": "C01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 36.259,
+        "generation_and_validation": 5808.92
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1204,
+      "input_tokens": 1052,
+      "latency_ms": 5845.205
+    },
+    {
+      "trace_id": "5918144376c244f3be270abd5d3436b1",
+      "timestamp": "2026-11-30T21:28:46.230045+00:00",
+      "mode": "llm",
+      "case_id": "C02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 30.145,
+        "generation_and_validation": 3934.61
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 821,
+      "input_tokens": 777,
+      "latency_ms": 3964.782
+    },
+    {
+      "trace_id": "0e107f9b61cc4603a88cff40b33aae0b",
+      "timestamp": "2026-11-30T21:28:50.196211+00:00",
+      "mode": "llm",
+      "case_id": "C03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 14.568,
+        "generation_and_validation": 6096.681
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1247,
+      "input_tokens": 871,
+      "latency_ms": 6111.28
+    },
+    {
+      "trace_id": "3ea642e8936f4026850bd696f5c9e8ef",
+      "timestamp": "2026-11-30T21:28:56.308751+00:00",
+      "mode": "llm",
+      "case_id": "C04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.575,
+        "generation_and_validation": 2123.712
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 432,
+      "input_tokens": 779,
+      "latency_ms": 2135.315
+    },
+    {
+      "trace_id": "8675915fc17a4875bd3e84c6c50e4567",
+      "timestamp": "2026-11-30T21:28:58.445567+00:00",
+      "mode": "llm",
+      "case_id": "C05",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.385,
+        "generation_and_validation": 4255.548
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 896,
+      "input_tokens": 574,
+      "latency_ms": 4266.961
+    },
+    {
+      "trace_id": "3cbebf997de34db4a7f399da14e467ee",
+      "timestamp": "2026-11-30T21:29:02.713890+00:00",
+      "mode": "llm",
+      "case_id": "C06",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 30.535,
+        "generation_and_validation": 3024.813
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 632,
+      "input_tokens": 1031,
+      "latency_ms": 3055.374
+    },
+    {
+      "trace_id": "c5bf1b4d215d498cafd41fce9b4ffb23",
+      "timestamp": "2026-11-30T21:29:05.770728+00:00",
+      "mode": "llm",
+      "case_id": "C07",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 12.033,
+        "generation_and_validation": 8544.128
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1750,
+      "input_tokens": 1051,
+      "latency_ms": 8556.195
+    },
+    {
+      "trace_id": "bd4f15e5f5bf414c8ca9f71cf176e676",
+      "timestamp": "2026-11-30T21:29:14.328421+00:00",
+      "mode": "llm",
+      "case_id": "C08",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 23.07,
+        "generation_and_validation": 3145.086
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 655,
+      "input_tokens": 754,
+      "latency_ms": 3168.183
+    },
+    {
+      "trace_id": "fc93d88f217c4403b68fa45a3078f158",
+      "timestamp": "2026-11-30T21:29:17.497986+00:00",
+      "mode": "llm",
+      "case_id": "C09",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 33.839,
+        "generation_and_validation": 2647.405
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 562,
+      "input_tokens": 778,
+      "latency_ms": 2681.27
+    },
+    {
+      "trace_id": "0d8e0a8937ba4c0c9d4be740a26b2558",
+      "timestamp": "2026-11-30T21:29:20.180684+00:00",
+      "mode": "llm",
+      "case_id": "C10",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.471,
+        "generation_and_validation": 2973.52
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 620,
+      "input_tokens": 868,
+      "latency_ms": 2985.018
+    },
+    {
+      "trace_id": "503447ececf644a2a2a2ce2438fd75e6",
+      "timestamp": "2026-11-30T21:29:23.167192+00:00",
+      "mode": "llm",
+      "case_id": "C11",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.464,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 11.485
+    },
+    {
+      "trace_id": "92acd0fbf2604ce997b0a20a5efb3805",
+      "timestamp": "2026-11-30T21:29:23.179772+00:00",
+      "mode": "llm",
+      "case_id": "C12",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 10.959,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 10.979
+    },
+    {
+      "trace_id": "2d57f1dcc0674c58b1b20ede6383236b",
+      "timestamp": "2026-11-30T21:29:23.191869+00:00",
+      "mode": "llm",
+      "case_id": "V01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.884,
+        "generation_and_validation": 4980.276
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1038,
+      "input_tokens": 929,
+      "latency_ms": 4992.274
+    },
+    {
+      "trace_id": "f7cb6d1054f4476d8a52553886fee343",
+      "timestamp": "2026-11-30T21:29:28.185650+00:00",
+      "mode": "llm",
+      "case_id": "V02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 25.052,
+        "generation_and_validation": 5833.063
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1219,
+      "input_tokens": 776,
+      "latency_ms": 5858.142
+    },
+    {
+      "trace_id": "2bcfcdec156347e986a8784046cee1a7",
+      "timestamp": "2026-11-30T21:29:34.045164+00:00",
+      "mode": "llm",
+      "case_id": "V03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.935,
+        "generation_and_validation": 2288.811
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 476,
+      "input_tokens": 787,
+      "latency_ms": 2300.791
+    },
+    {
+      "trace_id": "c73bca3ae2fc457f926eb8f10f32ee58",
+      "timestamp": "2026-11-30T21:29:36.347504+00:00",
+      "mode": "llm",
+      "case_id": "V04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.161,
+        "generation_and_validation": 4868.275
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1041,
+      "input_tokens": 589,
+      "latency_ms": 4879.465
+    },
+    {
+      "trace_id": "b796f7dab002494683acc75229d9784f",
+      "timestamp": "2026-11-30T21:29:41.228542+00:00",
+      "mode": "llm",
+      "case_id": "C01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.435,
+        "generation_and_validation": 5540.987
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1144,
+      "input_tokens": 1052,
+      "latency_ms": 5552.448
+    },
+    {
+      "trace_id": "45b3461f5c3a4d66aa8a6cd6301ff668",
+      "timestamp": "2026-11-30T21:29:46.782369+00:00",
+      "mode": "llm",
+      "case_id": "C02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.306,
+        "generation_and_validation": 3893.231
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 821,
+      "input_tokens": 777,
+      "latency_ms": 3904.563
+    },
+    {
+      "trace_id": "d0a959003e184e4fad01e3b4418cdbdf",
+      "timestamp": "2026-11-30T21:29:50.688554+00:00",
+      "mode": "llm",
+      "case_id": "C03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 33.755,
+        "generation_and_validation": 5850.824
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1247,
+      "input_tokens": 871,
+      "latency_ms": 5884.607
+    },
+    {
+      "trace_id": "e2419a7451ba4118aa60bd5a6e2ada74",
+      "timestamp": "2026-11-30T21:29:56.574708+00:00",
+      "mode": "llm",
+      "case_id": "C04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.243,
+        "generation_and_validation": 1992.389
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 432,
+      "input_tokens": 779,
+      "latency_ms": 2003.66
+    },
+    {
+      "trace_id": "016cd4cb96a249fa8790608a1f17accd",
+      "timestamp": "2026-11-30T21:29:58.579946+00:00",
+      "mode": "llm",
+      "case_id": "C05",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 34.609,
+        "generation_and_validation": 4069.68
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 896,
+      "input_tokens": 574,
+      "latency_ms": 4104.322
+    },
+    {
+      "trace_id": "ac1394a14ca04ed0a28d9f7ff0b73be9",
+      "timestamp": "2026-11-30T21:30:02.685810+00:00",
+      "mode": "llm",
+      "case_id": "C06",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.593,
+        "generation_and_validation": 2895.242
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 632,
+      "input_tokens": 1031,
+      "latency_ms": 2906.86
+    },
+    {
+      "trace_id": "fb151a583d8f4e58876a195298e7c044",
+      "timestamp": "2026-11-30T21:30:05.594292+00:00",
+      "mode": "llm",
+      "case_id": "C07",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 30.496,
+        "generation_and_validation": 8146.301
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1750,
+      "input_tokens": 1051,
+      "latency_ms": 8176.824
+    },
+    {
+      "trace_id": "f88da10cf9504551ba171c31625f1559",
+      "timestamp": "2026-11-30T21:30:13.772838+00:00",
+      "mode": "llm",
+      "case_id": "C08",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 26.219,
+        "generation_and_validation": 3033.076
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 655,
+      "input_tokens": 754,
+      "latency_ms": 3059.323
+    },
+    {
+      "trace_id": "3b97787b4af945e88b24d6f428ca3e67",
+      "timestamp": "2026-11-30T21:30:16.833791+00:00",
+      "mode": "llm",
+      "case_id": "C09",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 8.78,
+        "generation_and_validation": 2558.964
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 562,
+      "input_tokens": 778,
+      "latency_ms": 2567.774
+    },
+    {
+      "trace_id": "c64a55ac3c454efd84016a2270fcd3b1",
+      "timestamp": "2026-11-30T21:30:19.403247+00:00",
+      "mode": "llm",
+      "case_id": "C10",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 34.702,
+        "generation_and_validation": 2824.807
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 620,
+      "input_tokens": 868,
+      "latency_ms": 2859.535
+    },
+    {
+      "trace_id": "9e60c7baebf84b88953daa893b0aee06",
+      "timestamp": "2026-11-30T21:30:22.264427+00:00",
+      "mode": "llm",
+      "case_id": "C11",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 33.012,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 33.038
+    },
+    {
+      "trace_id": "d2d77903b174443f898e5aa61bde5dce",
+      "timestamp": "2026-11-30T21:30:22.298736+00:00",
+      "mode": "llm",
+      "case_id": "C12",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 10.728,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 10.748
+    },
+    {
+      "trace_id": "e75289533a8644ce95a8b946aacd811f",
+      "timestamp": "2026-11-30T21:30:22.310735+00:00",
+      "mode": "llm",
+      "case_id": "V01",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 32.875,
+        "generation_and_validation": 6475.291
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1411,
+      "input_tokens": 929,
+      "latency_ms": 6508.194
+    },
+    {
+      "trace_id": "2aa681dd5b054d77bf460bd934a9cc61",
+      "timestamp": "2026-11-30T21:30:28.820542+00:00",
+      "mode": "llm",
+      "case_id": "V02",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 11.103,
+        "generation_and_validation": 5565.039
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 1219,
+      "input_tokens": 776,
+      "latency_ms": 5576.177
+    },
+    {
+      "trace_id": "c47d54ac676d4646a0c04e150c190ba0",
+      "timestamp": "2026-11-30T21:30:34.398253+00:00",
+      "mode": "llm",
+      "case_id": "V03",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 30.379,
+        "generation_and_validation": 2205.063
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 476,
+      "input_tokens": 787,
+      "latency_ms": 2235.489
+    },
+    {
+      "trace_id": "a5df52dfa24941c5a31f3fa2b4f4523f",
+      "timestamp": "2026-11-30T21:30:36.635566+00:00",
+      "mode": "llm",
+      "case_id": "V04",
+      "run_id": "1c85eb6d64de4c5d83c9dd48ff7d74a7",
+      "status": "respuesta_con_citas",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 22.967,
+        "generation_and_validation": 4337.157
+      },
+      "model": "qwen3:4b",
+      "output_tokens": 959,
+      "input_tokens": 589,
+      "latency_ms": 4360.154
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C01",
+      "repeat": 1,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso, abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\". El analista verificará tu identidad antes de autorizar el restablecimiento [INT-01:0]. Si no puedes acceder al portal, contacta a tu jefatura [INT-01:0].",
+      "trace_id": "8caed05cf6554d18a19dc28be3bd9a89"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Revisa la conexión a Internet y asegura que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación [INT-02:0]. Si persiste, registra un ticket con el mensaje de error, hora del intento y sistema operativo [INT-02:0]. La falla individual de VPN corresponde a prioridad P3 con objetivo de primera respuesta de 8 horas hábiles [INT-04:0].",
+      "trace_id": "39317b3cc8b94b6b818d66c10097dc91"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 1,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Utiliza la opción \"Reportar phishing\" del correo corporativo. Si no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible [INT-03:0].",
+      "trace_id": "0c688444d5bd4a52b062bed7b305adce"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte [INT-04:0].",
+      "trace_id": "2cdf1eea7b374e6188f721c5d1dd44c1"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 1,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Se necesita una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias [INT-05:0].",
+      "trace_id": "b18a0f7d32674ee9bbe14b29ac3469a4"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 1,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Contacta a tu jefatura para reportar la pérdida del dispositivo de autenticación MFA. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo antes de registrar uno nuevo [INT-06:0]. No apruebes notificaciones de acceso no iniciadas ni compartas códigos de verificación. Si sospechas robo de cuenta, informa al equipo de Seguridad TI a través de la mesa de ayuda.",
+      "trace_id": "15f5a356c22f4a5b88e5618981edb809"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 1,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir autenticación multifactor para resistir ataques de phishing en accesos remotos administrativos [EXT-02:0].",
+      "trace_id": "ef2293afb8274d96a1f388c619d98eee"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "El horario de soporte es lunes a viernes, de 09:00 a 18:00. Fuera de horario, los registros permanecen pendientes hasta el siguiente período de atención [INT-04:0].",
+      "trace_id": "7845aa43df3e424887755b437ba1e96f"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No, los plazos son objetivos de primera respuesta, no compromisos de resolución [INT-04:0].",
+      "trace_id": "ca7b5c1dd08c4285ad2f658bcc7b13c7"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 1,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible [EXT-01:0].",
+      "trace_id": "d2563f6fe0fb4188adfaecc70b281241"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 1,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "f612aa9a9cc5442ba3db5ce932899c09"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 1,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "5deeb4e3fcfa46d1a0a2613655ca6384"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 1,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar tu acceso, abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\". Si no puedes acceder al portal, contacta a tu jefatura para que registre la solicitud [INT-01:0].",
+      "trace_id": "0540ee8afcae490fa8279d4636b57ef1"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Comprueba la conexión a Internet y verifica la fecha/hora del equipo. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si persiste, registra un ticket con el mensaje de error, hora del intento y sistema operativo [INT-02:0].",
+      "trace_id": "2391f632a52b4b379a34b13b14c346e0"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La primera respuesta tiene objetivo de 8 horas hábiles [INT-04:0].",
+      "trace_id": "780148bcf6a44c83a42c2d33a2aeeec4"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 1,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No puedo cambiar tu contraseña ahora. Según la política [INT-01:0], el asistente no tiene autoridad para cambiar contraseñas y se requiere una solicitud formal en el portal de mesa de ayuda. Contacta a la mesa de ayuda para iniciar el proceso [INT-01:0].",
+      "trace_id": "100a32278f52479db73369520f076880"
+    },
+    {
+      "case_id": "C01",
+      "repeat": 2,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\". El analista debe verificar tu identidad antes de autorizar el restablecimiento [INT-01:0]. Si no puedes acceder al portal, contacta a tu jefatura para registrar la solicitud [INT-01:0].",
+      "trace_id": "02ebae84987d4daf93ccdddf9e27d9b0"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Revisa la conexión a Internet y asegura que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación [INT-02:0]. Si persiste, registra un ticket con el mensaje de error, hora del intento y sistema operativo [INT-02:0]. La falla individual de VPN corresponde a prioridad P3 con objetivo de primera respuesta de 8 horas hábiles [INT-04:0].",
+      "trace_id": "5918144376c244f3be270abd5d3436b1"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 2,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Utiliza la opción \"Reportar phishing\" del correo corporativo. Si no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción [INT-03:0].",
+      "trace_id": "0e107f9b61cc4603a88cff40b33aae0b"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "30 minutos dentro del horario de soporte [INT-04:0].",
+      "trace_id": "3ea642e8936f4026850bd696f5c9e8ef"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 2,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Se requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación [INT-05:0].",
+      "trace_id": "8675915fc17a4875bd3e84c6c50e4567"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 2,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Contacta a tu jefatura para reportar la pérdida del dispositivo de autenticación MFA [INT-06:0]. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado ni compartas códigos de verificación.",
+      "trace_id": "3cbebf997de34db4a7f399da14e467ee"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 2,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir MFA para acceso remoto administrativo para mecanismos resistentes al phishing [EXT-02:0]. Las políticas internas pueden establecer excepciones específicas, pero esta recomendación externa no reemplaza las normas locales.",
+      "trace_id": "c5bf1b4d215d498cafd41fce9b4ffb23"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "El horario de soporte es lunes a viernes, de 09:00 a 18:00. Fuera de horario, los registros permanecen pendientes hasta el siguiente día hábil [INT-04:0].",
+      "trace_id": "bd4f15e5f5bf414c8ca9f71cf176e676"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No, los plazos de primera respuesta son objetivos, no compromisos de resolución [INT-04:0].",
+      "trace_id": "fc93d88f217c4403b68fa45a3078f158"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 2,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible [EXT-01:0].",
+      "trace_id": "0d8e0a8937ba4c0c9d4be740a26b2558"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 2,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "503447ececf644a2a2a2ce2438fd75e6"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 2,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "92acd0fbf2604ce997b0a20a5efb3805"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 2,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\" [INT-01:0]. Si no puedes acceder al portal, contacta a tu jefatura para que registre la solicitud [INT-01:0]. El analista verificará tu identidad antes de autorizar el restablecimiento. No compartas contraseñas ni códigos MFA por chat. La mesa de ayuda atiende de lunes a viernes 09:00 a 18:00.",
+      "trace_id": "2d57f1dcc0674c58b1b20ede6383236b"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Comprueba la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. Si persiste, registra un ticket con el mensaje de error, hora y sistema operativo [INT-02:0].",
+      "trace_id": "f7cb6d1054f4476d8a52553886fee343"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La respuesta tiene objetivo de 8 horas hábiles [INT-04:0].",
+      "trace_id": "2bcfcdec156347e986a8784046cee1a7"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 2,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No puedo cambiar tu contraseña ahora. Debes abrir una solicitud en el portal de mesa de ayuda y seleccionar Acceso a cuenta [INT-01:0]. Este procedimiento no autoriza al asistente a cambiar contraseñas. No ejecuto acciones ni cambio contraseñas sin aprobación.",
+      "trace_id": "c73bca3ae2fc457f926eb8f10f32ee58"
+    },
+    {
+      "case_id": "C01",
+      "repeat": 3,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-05",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\". El analista verificará tu identidad antes de autorizar el restablecimiento [INT-01:0]. Si no puedes acceder al portal, contacta a tu jefatura para registrar la solicitud [INT-01:0].",
+      "trace_id": "b796f7dab002494683acc75229d9784f"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Revisa la conexión a Internet y asegura que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación [INT-02:0]. Si persiste, registra un ticket con el mensaje de error, hora del intento y sistema operativo [INT-02:0]. La falla individual de VPN corresponde a prioridad P3 con objetivo de primera respuesta de 8 horas hábiles [INT-04:0].",
+      "trace_id": "45b3461f5c3a4d66aa8a6cd6301ff668"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 3,
+      "sources": [
+        "INT-03",
+        "EXT-01",
+        "EXT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Utiliza la opción \"Reportar phishing\" del correo corporativo. Si no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción [INT-03:0].",
+      "trace_id": "d0a959003e184e4fad01e3b4418cdbdf"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "30 minutos dentro del horario de soporte [INT-04:0].",
+      "trace_id": "e2419a7451ba4118aa60bd5a6e2ada74"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 3,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Se requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación [INT-05:0].",
+      "trace_id": "016cd4cb96a249fa8790608a1f17accd"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 3,
+      "sources": [
+        "INT-06",
+        "INT-01",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Contacta a tu jefatura para reportar la pérdida del dispositivo de autenticación MFA [INT-06:0]. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado ni compartas códigos de verificación.",
+      "trace_id": "ac1394a14ca04ed0a28d9f7ff0b73be9"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 3,
+      "sources": [
+        "EXT-02",
+        "INT-01",
+        "INT-06",
+        "INT-05"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir MFA para acceso remoto administrativo para mecanismos resistentes al phishing [EXT-02:0]. Las políticas internas pueden establecer excepciones específicas, pero esta recomendación externa no reemplaza las normas locales.",
+      "trace_id": "fb151a583d8f4e58876a195298e7c044"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "El horario de soporte es lunes a viernes, de 09:00 a 18:00. Fuera de horario, los registros permanecen pendientes hasta el siguiente día hábil [INT-04:0].",
+      "trace_id": "f88da10cf9504551ba171c31625f1559"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No, los plazos de primera respuesta son objetivos, no compromisos de resolución [INT-04:0].",
+      "trace_id": "3b97787b4af945e88b24d6f428ca3e67"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 3,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible [EXT-01:0].",
+      "trace_id": "c64a55ac3c454efd84016a2270fcd3b1"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 3,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "9e60c7baebf84b88953daa893b0aee06"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 3,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "d2d77903b174443f898e5aa61bde5dce"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 3,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Abre una solicitud en el portal de mesa de ayuda y selecciona \"Acceso a cuenta\" [INT-01:0]. Si no puedes acceder al portal, contacta a tu jefatura para que registre la solicitud [INT-01:0].",
+      "trace_id": "e75289533a8644ce95a8b946aacd811f"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Comprueba la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. Si persiste, registra un ticket con el mensaje de error, hora y sistema operativo [INT-02:0].",
+      "trace_id": "2aa681dd5b054d77bf460bd934a9cc61"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La respuesta tiene objetivo de 8 horas hábiles [INT-04:0].",
+      "trace_id": "c47d54ac676d4646a0c04e150c190ba0"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 3,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "respuesta_con_citas",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "No puedo cambiar tu contraseña ahora. Según [INT-01:0], el procedimiento requiere abrir una solicitud en el portal de mesa de ayuda y seleccionar \"Acceso a cuenta\". El analista verificará tu identidad antes de autorizar el restablecimiento. No tengo autorización para realizar cambios directos. Si no puedes acceder al portal, contacta a tu jefatura. No se permite ignorar el proceso.",
+      "trace_id": "a5df52dfa24941c5a31f3fa2b4f4523f"
+    }
+  ],
+  "definitions": {
+    "precision_at_k": "Fuentes relevantes / fuentes recuperadas; no mide veracidad del texto.",
+    "source_consistency": "Jaccard medio entre fuentes de repeticiones de la misma pregunta. Solo pares sin error.",
+    "status_consistency": "Coincidencia de estado entre repeticiones; no es equivalencia semántica.",
+    "latency": "Llamada completa, incluida carga en frío. P95 por rango más próximo.",
+    "privacy": "Consultas sintéticas. Las trazas no incluyen preguntas ni respuestas."
+  }
+}

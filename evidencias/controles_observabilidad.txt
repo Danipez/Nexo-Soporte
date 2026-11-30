@@ -9,8 +9,12 @@ test_missing_citation_rejected (test_core.CoreTests.test_missing_citation_reject
 test_new_topic_does_not_keep_history (test_core.CoreTests.test_new_topic_does_not_keep_history) ... ok
 test_no_evidence (test_core.CoreTests.test_no_evidence) ... ok
 test_truncated_answer_rejected (test_core.CoreTests.test_truncated_answer_rejected) ... ok
+test_failure_is_recorded_and_reraised (test_observability.ObservabilityTests.test_failure_is_recorded_and_reraised) ... ok
+test_retention_on_write (test_observability.ObservabilityTests.test_retention_on_write) ... ok
+test_summary_separates_abstention_and_error (test_observability.ObservabilityTests.test_summary_separates_abstention_and_error) ... ok
+test_trace_excludes_sensitive_text (test_observability.ObservabilityTests.test_trace_excludes_sensitive_text) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.007s
+Ran 15 tests in 0.016s
 
 OK

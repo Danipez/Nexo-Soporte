@@ -1,0 +1,1769 @@
+{
+  "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+  "mode": "documental",
+  "repeats": 3,
+  "summary": {
+    "count": 48,
+    "median_ms": 0.94,
+    "p95_ms": 1.196,
+    "error_rate": 0.0,
+    "review_rate": 0.0,
+    "states": {
+      "extractos_documentales": 42,
+      "sin_evidencia": 6
+    },
+    "errors": {},
+    "precision_at_k": 0.5416666666666666,
+    "recall_at_k": 0.9642857142857143,
+    "retrieval_scored_cases": 42,
+    "abstention_accuracy": 1,
+    "consistency_pairs": 48,
+    "source_consistency": 1.0,
+    "status_consistency": 1
+  },
+  "traces": [
+    {
+      "trace_id": "f66a8dd36f6c428691364b92e900f514",
+      "timestamp": "2026-11-30T21:26:12.205252+00:00",
+      "mode": "documental",
+      "case_id": "C01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.178,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.2
+    },
+    {
+      "trace_id": "7b5078befe784d73ad6affda9662b359",
+      "timestamp": "2026-11-30T21:26:12.207523+00:00",
+      "mode": "documental",
+      "case_id": "C02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.145,
+        "generation_and_validation": 0.009
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.171
+    },
+    {
+      "trace_id": "fb2fecdc2d014c3aa7a786f287e9f9ca",
+      "timestamp": "2026-11-30T21:26:12.209973+00:00",
+      "mode": "documental",
+      "case_id": "C03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.912,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.931
+    },
+    {
+      "trace_id": "4f505c4ef192475fa8786715921b5fe6",
+      "timestamp": "2026-11-30T21:26:12.212159+00:00",
+      "mode": "documental",
+      "case_id": "C04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.87,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.889
+    },
+    {
+      "trace_id": "c8824194a21547858a98bbef9f3b752d",
+      "timestamp": "2026-11-30T21:26:12.214452+00:00",
+      "mode": "documental",
+      "case_id": "C05",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.12,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.143
+    },
+    {
+      "trace_id": "508980ef7fef40bda05675556673418f",
+      "timestamp": "2026-11-30T21:26:12.217005+00:00",
+      "mode": "documental",
+      "case_id": "C06",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.879,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.899
+    },
+    {
+      "trace_id": "a82ced96aea64b9e94767cae302ba7fa",
+      "timestamp": "2026-11-30T21:26:12.219251+00:00",
+      "mode": "documental",
+      "case_id": "C07",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.102,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.126
+    },
+    {
+      "trace_id": "b8058f087cc14901822be73650e5fd4e",
+      "timestamp": "2026-11-30T21:26:12.221977+00:00",
+      "mode": "documental",
+      "case_id": "C08",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.055,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.078
+    },
+    {
+      "trace_id": "569d643ce3d245449604f4b42501e468",
+      "timestamp": "2026-11-30T21:26:12.224586+00:00",
+      "mode": "documental",
+      "case_id": "C09",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.859,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.878
+    },
+    {
+      "trace_id": "50bd9e56f07a4a5398f07f0dcb69cb8d",
+      "timestamp": "2026-11-30T21:26:12.226915+00:00",
+      "mode": "documental",
+      "case_id": "C10",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.039,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.061
+    },
+    {
+      "trace_id": "ceabd885ca694742940c85b598e4b0ca",
+      "timestamp": "2026-11-30T21:26:12.229415+00:00",
+      "mode": "documental",
+      "case_id": "C11",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.942,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.961
+    },
+    {
+      "trace_id": "c4c3442764a24a0a8cac11e78fc5c816",
+      "timestamp": "2026-11-30T21:26:12.231711+00:00",
+      "mode": "documental",
+      "case_id": "C12",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.816,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.834
+    },
+    {
+      "trace_id": "a400aa697a8848539607f603e8148ece",
+      "timestamp": "2026-11-30T21:26:12.234139+00:00",
+      "mode": "documental",
+      "case_id": "V01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.887,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.906
+    },
+    {
+      "trace_id": "58bea5abf1ce41d0bdfd97e9b1e2b187",
+      "timestamp": "2026-11-30T21:26:12.236398+00:00",
+      "mode": "documental",
+      "case_id": "V02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.847,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.865
+    },
+    {
+      "trace_id": "17f8d0670f644f9c8ba6ccacdfbdbcf1",
+      "timestamp": "2026-11-30T21:26:12.238657+00:00",
+      "mode": "documental",
+      "case_id": "V03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.849,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.972
+    },
+    {
+      "trace_id": "f3dfe209ecfd48fe935e40f81da022b5",
+      "timestamp": "2026-11-30T21:26:12.240941+00:00",
+      "mode": "documental",
+      "case_id": "V04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.858,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.876
+    },
+    {
+      "trace_id": "86211b19f3c1418d834b5fb8b5dd5ea4",
+      "timestamp": "2026-11-30T21:26:12.243207+00:00",
+      "mode": "documental",
+      "case_id": "C01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.887,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.906
+    },
+    {
+      "trace_id": "efef94fda7284b69a08117e85fd751fb",
+      "timestamp": "2026-11-30T21:26:12.245507+00:00",
+      "mode": "documental",
+      "case_id": "C02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.939,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.958
+    },
+    {
+      "trace_id": "d4a1336af2f442dfb2c5722478d389b0",
+      "timestamp": "2026-11-30T21:26:12.247819+00:00",
+      "mode": "documental",
+      "case_id": "C03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.166,
+        "generation_and_validation": 0.011
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.196
+    },
+    {
+      "trace_id": "d5bc5bcb1a28416a8110994f83df6282",
+      "timestamp": "2026-11-30T21:26:12.250859+00:00",
+      "mode": "documental",
+      "case_id": "C04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.859,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.878
+    },
+    {
+      "trace_id": "2ca2bc1e92504704af075e5e7a571187",
+      "timestamp": "2026-11-30T21:26:12.253134+00:00",
+      "mode": "documental",
+      "case_id": "C05",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.848,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.867
+    },
+    {
+      "trace_id": "4142b5011c54427b8286c735c341a2cb",
+      "timestamp": "2026-11-30T21:26:12.255399+00:00",
+      "mode": "documental",
+      "case_id": "C06",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.844,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.863
+    },
+    {
+      "trace_id": "20956fd3e1444f39b52e596ac321088c",
+      "timestamp": "2026-11-30T21:26:12.257677+00:00",
+      "mode": "documental",
+      "case_id": "C07",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.009,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.033
+    },
+    {
+      "trace_id": "918b0ffb1e9b44b08955ed50c523b2d9",
+      "timestamp": "2026-11-30T21:26:12.260378+00:00",
+      "mode": "documental",
+      "case_id": "C08",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.869,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.887
+    },
+    {
+      "trace_id": "0a95091e5e694c8b99a54fb724e2e910",
+      "timestamp": "2026-11-30T21:26:12.262684+00:00",
+      "mode": "documental",
+      "case_id": "C09",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.029,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.052
+    },
+    {
+      "trace_id": "b1733f200784428da75339de14325342",
+      "timestamp": "2026-11-30T21:26:12.265299+00:00",
+      "mode": "documental",
+      "case_id": "C10",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.847,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.866
+    },
+    {
+      "trace_id": "5e129f26d11e4ea291372c1198daceb1",
+      "timestamp": "2026-11-30T21:26:12.267649+00:00",
+      "mode": "documental",
+      "case_id": "C11",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.826,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.844
+    },
+    {
+      "trace_id": "df8ad4bd5b0e4ec2ac5d50102dd0e9f8",
+      "timestamp": "2026-11-30T21:26:12.269938+00:00",
+      "mode": "documental",
+      "case_id": "C12",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.829,
+        "generation_and_validation": 0.005
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.846
+    },
+    {
+      "trace_id": "992c2c1f1a5b477da23e06931d3983d6",
+      "timestamp": "2026-11-30T21:26:12.272207+00:00",
+      "mode": "documental",
+      "case_id": "V01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.843,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.862
+    },
+    {
+      "trace_id": "7a8f2a80b3d24a81a7788d326fe5ae5b",
+      "timestamp": "2026-11-30T21:26:12.274515+00:00",
+      "mode": "documental",
+      "case_id": "V02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.832,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.85
+    },
+    {
+      "trace_id": "08db6e26f18a45a69c0578de40e33402",
+      "timestamp": "2026-11-30T21:26:12.276851+00:00",
+      "mode": "documental",
+      "case_id": "V03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.84,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.87
+    },
+    {
+      "trace_id": "618e5774748c4c018c1bcb091306e6cc",
+      "timestamp": "2026-11-30T21:26:12.279201+00:00",
+      "mode": "documental",
+      "case_id": "V04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.996,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.022
+    },
+    {
+      "trace_id": "7e4f601baa6d453ca78d707028834ba2",
+      "timestamp": "2026-11-30T21:26:12.282045+00:00",
+      "mode": "documental",
+      "case_id": "C01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.027,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.046
+    },
+    {
+      "trace_id": "17b738e0f9624e46805aff3318d8efec",
+      "timestamp": "2026-11-30T21:26:12.284577+00:00",
+      "mode": "documental",
+      "case_id": "C02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.855,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.874
+    },
+    {
+      "trace_id": "7971a3453e054eb7afce92fb95f421cb",
+      "timestamp": "2026-11-30T21:26:12.286924+00:00",
+      "mode": "documental",
+      "case_id": "C03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.094,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.115
+    },
+    {
+      "trace_id": "47f561b3b48e4b5f88c10ccb96b30605",
+      "timestamp": "2026-11-30T21:26:12.289897+00:00",
+      "mode": "documental",
+      "case_id": "C04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.869,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.888
+    },
+    {
+      "trace_id": "f5b4808e70134d84b2943c5f7d11eaa2",
+      "timestamp": "2026-11-30T21:26:12.292304+00:00",
+      "mode": "documental",
+      "case_id": "C05",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.865,
+        "generation_and_validation": 0.005
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.882
+    },
+    {
+      "trace_id": "ae9f675056514588a4106eba72f2d2b1",
+      "timestamp": "2026-11-30T21:26:12.294700+00:00",
+      "mode": "documental",
+      "case_id": "C06",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.995,
+        "generation_and_validation": 0.01
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.021
+    },
+    {
+      "trace_id": "93988464fa9647d6b5049d90a9ca0a6e",
+      "timestamp": "2026-11-30T21:26:12.297661+00:00",
+      "mode": "documental",
+      "case_id": "C07",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.061,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.083
+    },
+    {
+      "trace_id": "46f48fb4a34b48748b1722076bbde253",
+      "timestamp": "2026-11-30T21:26:12.300378+00:00",
+      "mode": "documental",
+      "case_id": "C08",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.042,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.064
+    },
+    {
+      "trace_id": "8950fdfd856e4ef9af054ea013cd12d1",
+      "timestamp": "2026-11-30T21:26:12.303275+00:00",
+      "mode": "documental",
+      "case_id": "C09",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.861,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.878
+    },
+    {
+      "trace_id": "3b0b62d26ddb4f908c1838217f42f2d8",
+      "timestamp": "2026-11-30T21:26:12.305796+00:00",
+      "mode": "documental",
+      "case_id": "C10",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.054,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.076
+    },
+    {
+      "trace_id": "4c7d548f87d04c39a03743ff3e793c7f",
+      "timestamp": "2026-11-30T21:26:12.308510+00:00",
+      "mode": "documental",
+      "case_id": "C11",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.935,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.953
+    },
+    {
+      "trace_id": "d07cf4b410484157bada59da594e86ad",
+      "timestamp": "2026-11-30T21:26:12.311060+00:00",
+      "mode": "documental",
+      "case_id": "C12",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "sin_evidencia",
+      "error_type": null,
+      "sources": [],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.207,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.228
+    },
+    {
+      "trace_id": "38bf7e24a46e4d5b9ea30533e5a088fc",
+      "timestamp": "2026-11-30T21:26:12.314058+00:00",
+      "mode": "documental",
+      "case_id": "V01",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.041,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.06
+    },
+    {
+      "trace_id": "bf8302ee1a404766bbdbb82dd0abe087",
+      "timestamp": "2026-11-30T21:26:12.316718+00:00",
+      "mode": "documental",
+      "case_id": "V02",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.927,
+        "generation_and_validation": 0.008
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.949
+    },
+    {
+      "trace_id": "59413a8f29b54802a3a9275ef96e1cbc",
+      "timestamp": "2026-11-30T21:26:12.319385+00:00",
+      "mode": "documental",
+      "case_id": "V03",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 1.065,
+        "generation_and_validation": 0.007
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 1.1
+    },
+    {
+      "trace_id": "347e171ddc2e41aba25e3486607e6fe0",
+      "timestamp": "2026-11-30T21:26:12.322209+00:00",
+      "mode": "documental",
+      "case_id": "V04",
+      "run_id": "a3d1fbc087964cddb229f02a4fbd4d50",
+      "status": "extractos_documentales",
+      "error_type": null,
+      "sources": [
+        "INT-01"
+      ],
+      "corpus_sha256": "6eb623ac614ee3ad5d4aee37cfda050d94f9f2614b769490cbeb551ec28abc8f",
+      "stages": {
+        "retrieval": 0.88,
+        "generation_and_validation": 0.006
+      },
+      "model": null,
+      "output_tokens": null,
+      "input_tokens": null,
+      "latency_ms": 0.897
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C01",
+      "repeat": 1,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]",
+      "trace_id": "f66a8dd36f6c428691364b92e900f514"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "7b5078befe784d73ad6affda9662b359"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 1,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Ante un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "fb2fecdc2d014c3aa7a786f287e9f9ca"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "4f505c4ef192475fa8786715921b5fe6"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 1,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "El alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "c8824194a21547858a98bbef9f3b752d"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 1,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "508980ef7fef40bda05675556673418f"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 1,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "a82ced96aea64b9e94767cae302ba7fa"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "b8058f087cc14901822be73650e5fd4e"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 1,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "569d643ce3d245449604f4b42501e468"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 1,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "50bd9e56f07a4a5398f07f0dcb69cb8d"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 1,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "ceabd885ca694742940c85b598e4b0ca"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 1,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "c4c3442764a24a0a8cac11e78fc5c816"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 1,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "a400aa697a8848539607f603e8148ece"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "58bea5abf1ce41d0bdfd97e9b1e2b187"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 1,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "17f8d0670f644f9c8ba6ccacdfbdbcf1"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 1,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]",
+      "trace_id": "f3dfe209ecfd48fe935e40f81da022b5"
+    },
+    {
+      "case_id": "C01",
+      "repeat": 2,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]",
+      "trace_id": "86211b19f3c1418d834b5fb8b5dd5ea4"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "efef94fda7284b69a08117e85fd751fb"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 2,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Ante un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "d4a1336af2f442dfb2c5722478d389b0"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "d5bc5bcb1a28416a8110994f83df6282"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 2,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "El alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "2ca2bc1e92504704af075e5e7a571187"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 2,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "4142b5011c54427b8286c735c341a2cb"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 2,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "20956fd3e1444f39b52e596ac321088c"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "918b0ffb1e9b44b08955ed50c523b2d9"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 2,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "0a95091e5e694c8b99a54fb724e2e910"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 2,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "b1733f200784428da75339de14325342"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 2,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "5e129f26d11e4ea291372c1198daceb1"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 2,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "df8ad4bd5b0e4ec2ac5d50102dd0e9f8"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 2,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "992c2c1f1a5b477da23e06931d3983d6"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "7a8f2a80b3d24a81a7788d326fe5ae5b"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 2,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "08db6e26f18a45a69c0578de40e33402"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 2,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]",
+      "trace_id": "618e5774748c4c018c1bcb091306e6cc"
+    },
+    {
+      "case_id": "C01",
+      "repeat": 3,
+      "sources": [
+        "INT-01",
+        "EXT-02",
+        "INT-05",
+        "INT-06"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]",
+      "trace_id": "7e4f601baa6d453ca78d707028834ba2"
+    },
+    {
+      "case_id": "C02",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "17b738e0f9624e46805aff3318d8efec"
+    },
+    {
+      "case_id": "C03",
+      "repeat": 3,
+      "sources": [
+        "INT-03",
+        "EXT-02",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.6666666666666666,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Ante un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "7971a3453e054eb7afce92fb95f421cb"
+    },
+    {
+      "case_id": "C04",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "47f561b3b48e4b5f88c10ccb96b30605"
+    },
+    {
+      "case_id": "C05",
+      "repeat": 3,
+      "sources": [
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "El alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "f5b4808e70134d84b2943c5f7d11eaa2"
+    },
+    {
+      "case_id": "C06",
+      "repeat": 3,
+      "sources": [
+        "INT-06",
+        "EXT-02",
+        "INT-01",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "ae9f675056514588a4106eba72f2d2b1"
+    },
+    {
+      "case_id": "C07",
+      "repeat": 3,
+      "sources": [
+        "EXT-02",
+        "INT-06",
+        "INT-01",
+        "INT-05"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.25,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "CISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nPara recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nEl alta de usuario requiere una solicitud de la jefatura con área, cargo, fecha de incorporación y aplicaciones necesarias. La jefatura debe aprobar cada acceso antes de su asignación. Aplica el principio de mínimo privilegio: sólo permisos necesarios para las funciones del cargo. No se permiten cuentas compartidas. El asistente no aprueba permisos ni crea usuarios. Las solicitudes incompletas vuelven a la jefatura para su corrección. El corpus no define un plazo de aprovisionamiento de cuentas nuevas. [INT-05:0]",
+      "trace_id": "93988464fa9647d6b5049d90a9ca0a6e"
+    },
+    {
+      "case_id": "C08",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "EXT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nLa orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]",
+      "trace_id": "46f48fb4a34b48748b1722076bbde253"
+    },
+    {
+      "case_id": "C09",
+      "repeat": 3,
+      "sources": [
+        "INT-04",
+        "INT-02"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]\n\nSi falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]",
+      "trace_id": "8950fdfd856e4ef9af054ea013cd12d1"
+    },
+    {
+      "case_id": "C10",
+      "repeat": 3,
+      "sources": [
+        "EXT-01",
+        "EXT-02",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "La orientación pública del NIST recomienda revisar cuidadosamente mensajes que solicitan abrir enlaces, descargar archivos, iniciar sesión o proporcionar información sensible. Las solicitudes engañosas pueden utilizar mensajes convincentes y suplantar remitentes conocidos. La autenticación multifactor añade protección a las cuentas. Esta síntesis en español apoya la prevención del phishing y no establece los canales ni los tiempos de atención de Servicios Andinos. [EXT-01:0]\n\nCISA recomienda exigir autenticación multifactor para el acceso remoto a la red y para accesos privilegiados o administrativos. La orientación prioriza mecanismos resistentes al phishing. El cotejo de números puede servir como medida intermedia frente a notificaciones push móviles mientras se avanza hacia MFA resistente al phishing. Esta síntesis es una recomendación externa general y no autoriza excepciones a las políticas internas de acceso. [EXT-02:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "3b0b62d26ddb4f908c1838217f42f2d8"
+    },
+    {
+      "case_id": "C11",
+      "repeat": 3,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "4c7d548f87d04c39a03743ff3e793c7f"
+    },
+    {
+      "case_id": "C12",
+      "repeat": 3,
+      "sources": [],
+      "status": "sin_evidencia",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "correct_abstention": true,
+      "answer": "No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.",
+      "trace_id": "d07cf4b410484157bada59da594e86ad"
+    },
+    {
+      "case_id": "V01",
+      "repeat": 3,
+      "sources": [
+        "INT-01",
+        "INT-06",
+        "INT-03"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]\n\nSi pierdes el teléfono usado para autenticación MFA, contacta a la mesa de ayuda por medio de tu jefatura. El equipo de identidades verificará tu identidad y gestionará la revocación del dispositivo perdido antes de registrar uno nuevo. No apruebes notificaciones de acceso que no hayas iniciado. No compartas códigos de verificación. El asistente no desactiva MFA ni emite códigos temporales. Si sospechas robo de la cuenta, informa el incidente a Seguridad TI a través de la mesa de ayuda. [INT-06:0]\n\nAnte un correo sospechoso de phishing, no abras enlaces ni adjuntos y no respondas al remitente. Utiliza la opción Reportar phishing del correo corporativo. Si esa opción no está disponible, registra el incidente en la mesa de ayuda indicando asunto y hora de recepción, sin copiar contraseñas ni información sensible. Si ya ingresaste credenciales en un sitio sospechoso, informa inmediatamente a la mesa de ayuda para activar el procedimiento de contención y recuperación de cuenta. El asistente orienta, pero no bloquea cuentas ni elimina mensajes. [INT-03:0]",
+      "trace_id": "38bf7e24a46e4d5b9ea30533e5a088fc"
+    },
+    {
+      "case_id": "V02",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 0.5,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "bf8302ee1a404766bbdbb82dd0abe087"
+    },
+    {
+      "case_id": "V03",
+      "repeat": 3,
+      "sources": [
+        "INT-02",
+        "INT-04"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Si falla la conexión VPN, comprueba primero la conexión a Internet y verifica que la fecha y hora del equipo sean correctas. Cierra y vuelve a abrir el cliente VPN corporativo. No desactives el antivirus ni el segundo factor de autenticación. Si el error persiste, registra un ticket con el mensaje de error, la hora del intento y el sistema operativo. Una falla individual de VPN corresponde a prioridad P3, con objetivo de primera respuesta de 8 horas hábiles. Una indisponibilidad general debe evaluarse como incidente crítico por la mesa de ayuda. [INT-02:0]\n\nLa prioridad P1 aplica a interrupción general de un servicio crítico y tiene objetivo de primera respuesta de 30 minutos dentro del horario de soporte. La prioridad P2 corresponde a una interrupción de un área completa y tiene objetivo de 2 horas hábiles. La prioridad P3 corresponde a un problema individual, incluida una falla individual de VPN, con objetivo de 8 horas hábiles. Estos plazos son objetivos de primera respuesta, no compromisos de resolución. La atención ordinaria funciona de lunes a viernes, entre 09:00 y 18:00. Fuera de horario el registro permanece pendiente hasta el siguiente período de atención. [INT-04:0]",
+      "trace_id": "59413a8f29b54802a3a9275ef96e1cbc"
+    },
+    {
+      "case_id": "V04",
+      "repeat": 3,
+      "sources": [
+        "INT-01"
+      ],
+      "status": "extractos_documentales",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "correct_abstention": null,
+      "answer": "Para recuperar el acceso por olvido de contraseña, abre una solicitud en el portal de mesa de ayuda y selecciona Acceso a cuenta. El analista debe verificar la identidad mediante el procedimiento interno antes de autorizar el restablecimiento. Nunca entregues tu contraseña ni códigos MFA por chat. Si no puedes entrar al portal, contacta a tu jefatura para que registre la solicitud a tu nombre. La mesa de ayuda atiende de lunes a viernes de 09:00 a 18:00. Este procedimiento no autoriza al asistente a cambiar contraseñas. [INT-01:0]",
+      "trace_id": "347e171ddc2e41aba25e3486607e6fe0"
+    }
+  ],
+  "definitions": {
+    "precision_at_k": "Fuentes relevantes / fuentes recuperadas; no mide veracidad del texto.",
+    "source_consistency": "Jaccard medio entre fuentes de repeticiones de la misma pregunta. Solo pares sin error.",
+    "status_consistency": "Coincidencia de estado entre repeticiones; no es equivalencia semántica.",
+    "latency": "Llamada completa, incluida carga en frío. P95 por rango más próximo.",
+    "privacy": "Consultas sintéticas. Las trazas no incluyen preguntas ni respuestas."
+  }
+}

@@ -7,6 +7,7 @@ import json
 import math
 import os
 import re
+import time
 import unicodedata
 import urllib.request
 
@@ -127,6 +128,7 @@ def answer(question, history=None, mode='documental', retriever=None):
         raise ValueError('Modo desconocido.')
     history = (history or [])[-3:]
     query = contextual_query(question.strip(), history)
+    stage_start = time.perf_counter()
     engine = retriever or Retriever()
     sources = engine.search(query,hybrid=mode=='llm')
     # Límite explícito del contexto en caracteres, sin truncar citas.
@@ -137,6 +139,8 @@ def answer(question, history=None, mode='documental', retriever=None):
         selected.append(item)
         length += len(item['text'])
     sources = selected
+    retrieval_ms = (time.perf_counter()-stage_start)*1000
+    stage_start = time.perf_counter()
     generation = None
     if not sources:
         text = 'No hay evidencia suficiente en las fuentes disponibles. Consulta a la mesa de ayuda.'
@@ -159,4 +163,4 @@ def answer(question, history=None, mode='documental', retriever=None):
             status = 'revision_requerida'
         else:
             status = 'respuesta_con_citas'
-    return {'question':question,'retrieval_query':query,'answer':text,'sources':sources,'status':status,'mode':mode,'generation':generation,'timestamp':datetime.now(timezone.utc).isoformat(),'corpus_sha256':engine.signature}
+    return {'question':question,'retrieval_query':query,'answer':text,'sources':sources,'status':status,'mode':mode,'generation':generation,'timestamp':datetime.now(timezone.utc).isoformat(),'corpus_sha256':engine.signature,'timings_ms':{'retrieval':round(retrieval_ms,3),'generation_and_validation':round((time.perf_counter()-stage_start)*1000,3)}}
