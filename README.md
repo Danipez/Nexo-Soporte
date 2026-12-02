@@ -42,8 +42,8 @@ Nexo no cambia contraseñas ni crea cuentas. Las fuentes externas son resúmenes
 
 ## Entrega de observabilidad
 
-- `entregables/EP3/informe_EP3_Daniela_Pena_Mirko_Flores.docx`: informe editable.
+- `entregables/EP3/informe_EP3_Daniela_Pena_Mirko_Flores.docx`: informe.
 - `evidencias/observabilidad_*.json`: métricas y trazas reproducibles.
 - `docs/arquitectura.svg`: arquitectura del asistente original.
 
-La entrega actual está en `entregables/EP3`.
+La entrega actual está en `entregables/EP3`. El ZIP de EP3 incluye únicamente los documentos de esta etapa.
